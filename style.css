@@ -1,0 +1,7 @@
+@font-face{font-family:Lilita;src:url(title.woff2)}@font-face{font-family:Nunito;src:url(text.woff2);font-weight:400}@font-face{font-family:Nunito;src:url(bold.woff2);font-weight:800}
+*{box-sizing:border-box}body{margin:0;background:#fffdf6;color:#1d3733;font:400 18px/1.6 Nunito,system-ui,sans-serif}
+a{color:#12685b;text-underline-offset:3px}a:focus-visible{outline:3px solid #f0a63e;outline-offset:3px;border-radius:3px}
+h1,h2{font-family:Lilita,Nunito,sans-serif;font-weight:400;line-height:1.15;text-wrap:balance}h2{font-size:28px;margin:48px 0 10px}p{margin:0 0 16px}ul{margin:0 0 16px;padding-left:22px}li{margin:6px 0}b{font-weight:800}
+main{max-width:700px;margin:0 auto;padding:16px 24px 40px}footer{max-width:700px;margin:0 auto;padding:24px;border-top:2px solid #d5e5e0;display:flex;flex-wrap:wrap;gap:8px 28px}
+.hero{background:#4fb8a8;text-align:center;padding-top:clamp(36px,7vw,72px);overflow:hidden}.hero h1{margin:0;color:#fff;font-size:clamp(58px,13vw,136px);line-height:1;-webkit-text-stroke:.13em #12302e;paint-order:stroke fill}.hero p{margin:14px auto 0;padding:0 20px;max-width:34ch;font-weight:800;font-size:clamp(19px,2.6vw,25px);line-height:1.35;color:#0f2422}.hero img{display:block;width:100%;height:clamp(230px,40vw,540px);object-fit:cover;object-position:50% 60%;margin-top:0}
+.top{background:#4fb8a8;padding:22px 24px}.top div{max-width:652px;margin:0 auto}.top a{font:400 26px/1 Lilita,sans-serif;color:#0f2422;text-decoration:none}.doc h1{font-size:clamp(36px,7vw,52px);margin:32px 0 6px}.date{color:#4c6661}
